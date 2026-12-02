@@ -1,4 +1,4 @@
-English | [中文](/README-cn.md)
+Español | [中文](/README-cn.md)
 # OpenHub
 [![Releases](https://img.shields.io/badge/android-5.0%2B-brightgreen.svg)](https://play.google.com/store/apps/details?id=com.thirtydegreesray.openhub)
 [![Releases](https://img.shields.io/github/release/ThirtyDegreesRay/OpenHub.svg)](https://github.com/ThirtyDegreesRay/OpenHub/releases/latest)
@@ -14,7 +14,7 @@ An **open-source** GitHub Android client app, faster and concise.
 * One login types (OAuth)
 * Light, dark, and AMOLED dark theme, multiple accent colors
 * Markdown and code highlighting support
-* English, Simplified Chinese, Hebrew, German, Hindi, Portuguese, Korea, Spanish, Traditional Chinese, Russian, Polish, Georgian, Italian, Dutch, Czech and Portuguese(Brazil) support
+* Español, Simplified Chinese, Hebrew, German, Hindi, Portuguese, Korea, Spanish, Traditional Chinese, Russian, Polish, Georgian, Italian, Dutch, Czech and Portuguese(Brazil) support
 * Offline mode
 * Supports trending repositories page for all languages
 * Supports multi-account switching
